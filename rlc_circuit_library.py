@@ -1,10 +1,9 @@
-#Method: Using the transfer function for simulation
+#Method: Using the transfer function for modelling
 import matplotlib.pyplot as plt
 import numpy as np
 import control as ct
 
 plt.rcParams.update({"figure.figsize": (8, 4), "axes.grid": True})
-ct.config.defaults["freqplot.dB"] = True
 
 r, l, c = 2.0, 1.0, 0.5 #Ohm for resistor (r), henry for inductor (l) and faarad for capacitor (c)
 
