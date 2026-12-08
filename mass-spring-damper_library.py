@@ -30,28 +30,19 @@ m, k, b = 2.0, 1.5, 0.5
 
 A = [[0, 1], [-k/m, -b/m]]
 B = [[0], [1/m]]
-C = [[1, 0], [0, 1]]
-D = [[0], [0]]
+C = [[1, 0]]
+D = [[0]]
 
-msd_ss = ct.ss(A, B, C, D) 
-#this creates a state space model for msd system from the four matrices
-s = ct.tf('s') #tf is a function that creates a transfer function and s is te laplace variable 
-msd_tf = 1/(m*s**2 + b*s + k ) #this creates the transfer function
-
-result_tf = ct.step_response(msd_tf, T=np.linspace(0, 20, 2001))
+msd_ss = ct.ss(A, B, C, D) #this creates a state space model for msd system from the four matrices
 #this calculates the system's response to a step input
 result_ss = ct.step_response(msd_ss, T=np.linspace(0, 20, 2001))
 
-result_tf.outputs = 2 * result_tf.outputs
-result_ss.outputs = 2 * result_ss.outputs
-
 #draws a graph with time as the x-axis values and the system response values for the y-axis
-plt.plot(result_tf.time, result_tf.outputs, label="Transfer function") 
-plt.plot(result_ss.time, result_ss.outputs, '--', label="State-space") #
+plt.plot(result_ss.time, result_ss.outputs, label="State-space") #
 
 plt.xlabel("Time (s)") #the label for the x axis 
 plt.ylabel("Position x (m)") #the label for the y-axis 
-plt.title("Mass-spring-damper: response to a 2N step force")
+plt.title("Mass-spring-damper: response to a 1N step force")
 plt.legend()
 plt.show()
 
