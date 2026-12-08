@@ -12,19 +12,19 @@ The mass-spring-damper system is a mechanical system consisting of a mass, sprin
 
 Its governing differential equation is:
 
-\[
-m\ddot{x}+b\dot{x}+kx=F(t)
-\]
+$$
+m\ddot{x} + b\dot{x} + kx = F(t)
+$$
 
 The system is represented using state-space equations:
 
-\[
-\dot{x}=Ax+Bu
-\]
+$$
+\dot{x} = Ax + Bu
+$$
 
-\[
-y=Cx+Du
-\]
+$$
+y = Cx + Du
+$$
 
 The simulation models the displacement response of the system to a 1 N step force.
 
@@ -41,9 +41,10 @@ The series RLC circuit consists of a resistor, inductor, and capacitor.
 
 The simulation uses the transfer function relating input voltage to output current:
 
-\[
-\frac{I(s)}{V(s)}=\frac{s}{Ls^2+Rs+\frac{1}{C}}
-\]
+$$
+\frac{I(s)}{V(s)} =
+\frac{s}{Ls^2 + Rs + \frac{1}{C}}
+$$
 
 It examines the current response of the circuit to a 1 V step input.
 
