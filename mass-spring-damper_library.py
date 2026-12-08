@@ -1,4 +1,4 @@
-# Method: Transfer Function and State-Space
+# Method: State-Space Modelling
 
 #setups
 import numpy as np #for numerical calculation and arrays
@@ -10,15 +10,6 @@ import control as ct #this imports the control library for modelling control sys
 plt.rcParams.update({"figure.figsize": (8, 4), "axes.grid": True})
 #figure.figsize sets the figure width to 8 inches and height of 4 inches
 #axes.grid True turns on grid lines in the plot
-
-#configuring the control library 
-ct.config.defaults["freqplot.dB"] = True 
-#it accesses the library's default config settings and identifies the 
-#setting related to frequency-response plots then True sets it to display
-# magnitude in decibels by default.
-
-#A frequency response plot is a graph used in control engineering to 
-# examine how a system responds to different input frequencies.
 
 m, k, b = 2.0, 1.5, 0.5
 #Mass in kg, Spring constant in N/m, Damper in Ns/m
