@@ -8,7 +8,7 @@ A collection of Python-based simulations developed while learning control system
 
 **Method:** State-Space Modelling
 
-The mass-spring-damper system is a mechanical system consisting of a mass, spring, and damper.
+A mechanical system consisting of a mass, spring, and damper.
 
 Its governing differential equation is:
 
@@ -26,12 +26,23 @@ $$
 y = Cx + Du
 $$
 
-The simulation models the displacement response of the system to a 1 N step force.
+The simulation models the displacement response to a 1 N step force.
 
 **Parameters:**
 - Mass: 2 kg
 - Spring stiffness: 1.5 N/m
 - Damping coefficient: 0.5 Ns/m
+
+**Observations:**
+- The system exhibits an underdamped response, with oscillations gradually decreasing in amplitude.
+- The displacement approaches a steady-state value of approximately 0.667 m.
+- Damping reduces oscillations and helps the system settle.
+
+**Simulation Result:**
+
+![Mass-Spring-Damper Response](images/mass-spring-damper.png)
+
+---
 
 ### 2. Series RLC Circuit
 
@@ -39,19 +50,70 @@ The simulation models the displacement response of the system to a 1 N step forc
 
 The series RLC circuit consists of a resistor, inductor, and capacitor.
 
-The simulation uses the transfer function relating input voltage to output current:
+The transfer function relating input voltage to output current is:
 
 $$
 \frac{I(s)}{V(s)} =
 \frac{s}{Ls^2 + Rs + \frac{1}{C}}
 $$
 
-It examines the current response of the circuit to a 1 V step input.
+The simulation examines the current response to a 1 V step input.
 
 **Parameters:**
 - Resistance: 2 Ω
 - Inductance: 1 H
 - Capacitance: 0.5 F
+
+**Observations:**
+- The circuit exhibits an oscillatory transient current response.
+- The current eventually approaches zero as the capacitor charges and blocks steady-state DC current.
+
+**Simulation Result:**
+
+![Series RLC Circuit Response](images/series-rlc.png)
+
+---
+
+### 3. Nonlinear Pendulum Simulation
+
+**Method:** Nonlinear State-Space Modelling and Linearisation
+
+The simple pendulum is modelled using rotational Newton's second law.
+
+For the undamped pendulum:
+
+$$
+ml^2\ddot{\theta} + mgl\sin\theta = 0
+$$
+
+For the damped pendulum:
+
+$$
+ml^2\ddot{\theta} + c\dot{\theta} + mgl\sin\theta = 0
+$$
+
+The nonlinear models are implemented using the Python Control Systems Library. The damped pendulum is also linearised around its downward equilibrium to compare its response with the nonlinear model.
+
+**Parameters:**
+- Mass: 1 kg
+- Length: 0.5 m
+- Gravitational acceleration: 9.81 m/s²
+- Rotational damping coefficient: 0.1
+
+**Observations:**
+- The undamped pendulum exhibits sustained oscillations.
+- The damped pendulum gradually loses angular energy, causing its oscillation amplitude to decrease.
+- Linearisation provides a local approximation of the nonlinear pendulum dynamics around the selected equilibrium.
+
+**Simulation Results:**
+
+![Undamped Pendulum Response](images/undamped-pendulum.png)
+
+![Damped Pendulum Response](images/damped-pendulum.png)
+
+![Nonlinear and Linearised Pendulum Comparison](images/pendulum-linearisation.png)
+
+---
 
 ## Tools and Libraries
 
