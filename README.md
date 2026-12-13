@@ -47,11 +47,11 @@ The simulation models the displacement response to a 1 N step force.
 
 **Simulation Results:**
 
-**Position Response**
+**Position Response** - How the mass displacement changes over time.
 
 ![Mass-Spring-Damper Position Response](Images/mass-spring-damper_position.png)
 
-**Velocity Response**
+**Velocity Response** - How the mass's rate of motion changes over time.
 
 ![Mass-Spring-Damper Velocity Response](Images/mass-spring-damper_velocity.png)
 ---
