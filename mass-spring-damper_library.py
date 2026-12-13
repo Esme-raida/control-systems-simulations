@@ -11,7 +11,8 @@ plt.rcParams.update({"figure.figsize": (8, 4), "axes.grid": True})
 #figure.figsize sets the figure width to 8 inches and height of 4 inches
 #axes.grid True turns on grid lines in the plot
 
-m, k, b = 2.0, 1.5, 0.5
+m, k = 2.0, 1.5
+b = 0.5 #Set to 0 for undamped system
 #Mass in kg, Spring constant in N/m, Damper in Ns/m
 
 #The matrix/state space representation values 
