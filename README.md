@@ -31,17 +31,29 @@ The simulation models the displacement response to a 1 N step force.
 **Parameters:**
 - Mass: 2 kg
 - Spring stiffness: 1.5 N/m
-- Damping coefficient: 0.5 Ns/m
+- Damping coefficient: 0.5 Ns/m (damped case)
+- Damping coefficient: 0 Ns/m (undamped case)
+- Applied force: 1 N step input
+- Simulation time: 0–20 seconds
+- Time interval: 0.01 seconds
+
+
 
 **Observations:**
-- The system exhibits an underdamped response, with oscillations gradually decreasing in amplitude.
-- The displacement approaches a steady-state value of approximately 0.667 m.
-- Damping reduces oscillations and helps the system settle.
+- The damped system exhibits an underdamped response, with both position and velocity oscillations gradually decreasing in amplitude.
+- The damped system approaches a steady-state displacement of approximately 0.667 m, while its velocity approaches zero.
+- The undamped system exhibits sustained oscillations in both position and velocity because no energy is dissipated through damping.
+- Both systems oscillate around the same equilibrium displacement, but their transient responses differ due to the damping coefficient.
 
-**Simulation Result:**
+**Simulation Results:**
 
-![Mass-Spring-Damper Response](images/mass-spring-damper.png)
+**Position Response**
 
+![Mass-Spring-Damper Position Response](Images/mass-spring-damper_position.png)
+
+**Velocity Response**
+
+![Mass-Spring-Damper Velocity Response](Images/mass-spring-damper_velocity.png)
 ---
 
 ### 2. Series RLC Circuit
