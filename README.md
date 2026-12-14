@@ -88,7 +88,7 @@ The simulation examines the current response to a 1 V step input.
 Effect of Resistance on Current Response
 
 - `R = 0.5 Ω`: Peak current `0.548 A` at `1.063 s` (underdamped)
-- `R = 2.0 Ω`: Peak current `0.322 A` at `0.768 s`
+- `R = 2.0 Ω`: Peak current `0.322 A` at `0.768 s` (critically damped)
 - `R = 4.0 Ω`: Peak current `0.203 A` at `0.606 s` (overdamped)
 
 ![Series RLC Circuit Response](Images/series-rlc.png)
