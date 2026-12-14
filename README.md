@@ -79,12 +79,12 @@ The simulation examines the current response to a 1 V step input.
 
 **Observations:**
 - The current initially rises in response to the applied 1 V step input before gradually decreasing.
-- The current approaches zero as the capacitor charges and the circuit reaches steady state.
+- The current approaches zero as the capacitor charges, reaching DC steady state.
 - Increasing resistance reduces the peak current and increases damping.
 - The circuit exhibits an underdamped response when resistance is below the critical resistance of approximately 2.828 Ω.
 - At the critical resistance, the response becomes critically damped, while resistance above this value produces an overdamped response.
 
-**Simulation Result:**
+**Simulation Results:**
 Effect of Resistance on Current Response
 
 ![Series RLC Circuit Response](Images/series-rlc.png)
