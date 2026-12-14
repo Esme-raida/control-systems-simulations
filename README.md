@@ -38,13 +38,11 @@ The simulation models the position and velocity responses of damped and undamped
 - Time interval: 0.01 seconds
 
 
-
 **Observations:**
 - The damped system exhibits an underdamped response, with both position and velocity oscillations gradually decreasing in amplitude.
 - The damped system approaches a steady-state displacement of approximately 0.667 m, while its velocity approaches zero.
 - The undamped system exhibits sustained oscillations in both position and velocity because no energy is dissipated through damping.
-- Both systems oscillate around the same equilibrium displacement, but their transient responses differ due to the damping coefficient.
-
+- Both systems have the same equilibrium position, approximately 0.667 m, but their transient responses differ due to damping.
 **Simulation Results:**
 
 **Position Response** - How the mass displacement changes over time.
