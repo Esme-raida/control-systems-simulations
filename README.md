@@ -26,7 +26,7 @@ $$
 y = Cx + Du
 $$
 
-The simulation models the displacement response to a 1 N step force.
+The simulation models the position and velocity responses of damped and undamped systems to a 1 N step force.
 
 **Parameters:**
 - Mass: 2 kg
