@@ -70,17 +70,24 @@ $$
 The simulation examines the current response to a 1 V step input.
 
 **Parameters:**
-- Resistance: 2 Ω
-- Inductance: 1 H
-- Capacitance: 0.5 F
+- Resistance (R):	2 Ω
+- Inductance (L):	1 H
+- Capacitance (C):	0.5 F
+- Input voltage:	1 V step
+- Simulation time:	0–10 s
+- Time samples:	1000
 
 **Observations:**
-- The circuit exhibits an oscillatory transient current response.
-- The current eventually approaches zero as the capacitor charges and blocks steady-state DC current.
+- The current initially rises in response to the applied 1 V step input before gradually decreasing.
+- The current approaches zero as the capacitor charges and the circuit reaches steady state.
+- Increasing resistance reduces the peak current and increases damping.
+- The circuit exhibits an underdamped response when resistance is below the critical resistance of approximately 2.828 Ω.
+- At the critical resistance, the response becomes critically damped, while resistance above this value produces an overdamped response.
 
 **Simulation Result:**
+Effect of Resistance on Current Response
 
-![Series RLC Circuit Response](images/series-rlc.png)
+![Series RLC Circuit Response](Images/series-rlc.png)
 
 ---
 
