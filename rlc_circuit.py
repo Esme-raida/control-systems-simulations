@@ -17,6 +17,11 @@ for r in r_values:
     result = ct.step_response(rlc_tf, T=np.linspace(0, 10, 1000))
     results[r] = result
 
+    info = ct.step_info(rlc_tf)
+    print(info)
+    print(f"R = {r} Ohms -> Peak: {info['Peak']:.3f} A at {info['PeakTime']:.3f} s, "
+          f"Settling Time: {info['SettlingTime']:.3f} s")
+
 plt.figure()
 for r, result in results.items():
     plt.plot(result.time, result.outputs.squeeze(), label=f"R = {r} Ohms")
