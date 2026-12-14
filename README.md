@@ -128,9 +128,9 @@ The nonlinear models are implemented using the Python Control Systems Library. T
 
 **Simulation Results:**
 
-![Undamped Pendulum Response](images/undamped-pendulum.png)
+![Undamped Pendulum Response](Images/Undamped_pendulum.png)
 
-![Damped Pendulum Response](images/damped-pendulum.png)
+![Damped Pendulum Response](Images/damped_pendulum.png)
 
 ![Nonlinear and Linearised Pendulum Comparison](images/pendulum-linearisation.png)
 

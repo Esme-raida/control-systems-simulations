@@ -60,8 +60,8 @@ linear_response = ct.input_output_response(
 theta = response.states[0] #angular position at each point
 omega = response.states[1] #angular velocity at each point
 
-linear_theta = response.states[0]
-linear_omega = response.states[1]
+linear_theta = linear_response.states[0]
+linear_omega = linear_response.states[1]
 
 plt.figure(figsize=(10, 6))
 
