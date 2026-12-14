@@ -122,9 +122,19 @@ The nonlinear models are implemented using the Python Control Systems Library. T
 - Rotational damping coefficient: 0.1
 
 **Observations:**
-- The undamped pendulum exhibits sustained oscillations.
-- The damped pendulum gradually loses angular energy, causing its oscillation amplitude to decrease.
-- Linearisation provides a local approximation of the nonlinear pendulum dynamics around the selected equilibrium.
+1. Undamped simple pendulum
+   
+- The undamped pendulum oscillates continuously around its equilibrium position because there is no damping to dissipate mechanical energy.
+- The angular displacement varies periodically with time.
+- The nonlinear and linearised models show differences in their responses, particularly at the large initial angular displacement of 90°.
+- The linearised model approximates the pendulum's behaviour near the equilibrium position but becomes less accurate at larger angular displacements.
+
+2. Damped simple pendulum
+
+- The pendulum's oscillation amplitude gradually decreases due to the damping effect.
+- The system eventually settles at its downward equilibrium position.
+- Unlike the undamped system, mechanical energy is dissipated over time through damping.
+- The nonlinear and linearised models show differences, especially at larger angular displacements, because linearisation relies on the small-angle approximation.
 
 **Simulation Results:**
 
