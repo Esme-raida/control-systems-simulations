@@ -156,15 +156,15 @@ Two transfer functions are examined: a stable system and an unstable system. The
 
 Stable system (`G`):
 
-\[
+$$
 G(s)=\frac{s+2}{s^3+4s^2+6s+4}
-\]
+$$
 
 Unstable system (`G_unstable`):
 
-\[
+$$
 G_{\text{unstable}}(s)=\frac{s+2}{s^2-s-2}
-\]
+$$
 
 **Parameters:**
 
