@@ -148,54 +148,54 @@ The nonlinear models are implemented using the Python Control Systems Library. T
 
 **Method:** Transfer Function Modelling and Pole-Zero Analysis
 
-This investigates the stability of continuous-time systems using pole-zero analysis.
+This project investigates the stability of continuous-time systems using pole-zero analysis.
 
 Two transfer functions are examined: a stable system and an unstable system. Their poles and zeros are calculated and visualised on the complex plane using the Python Control Systems Library.
 
-**System Transfer Functions:**
+**Transfer Functions:**
 
-Stable system:
+Stable system (`G`):
 
-$$
-G_1(s)=\frac{s+2}{s^3+4s^2+6s+4}
-$$
+\[
+G(s)=\frac{s+2}{s^3+4s^2+6s+4}
+\]
 
-Unstable system:
+Unstable system (`G_unstable`):
 
-$$
-G_2(s)=\frac{s+2}{s^2-s-2}
-$$
+\[
+G_{\text{unstable}}(s)=\frac{s+2}{s^2-s-2}
+\]
 
 **Parameters:**
 
-- Stable system poles: \(-2,\ -1+j,\ -1-j\)
-- Stable system zero: \(-2\)
-- Unstable system poles: \(2,\ -1\)
-- Unstable system zero: \(-2\)
+- G poles: -2, -1 + j, -1 - j
+- G zero: -2
+- G_unstable poles: 2, -1
+- G_unstable zero: -2
 
 **Observations:**
 
-1. Stable system
+1. Stable system (G)
+   - All poles have negative real parts and lie in the left-half plane.
+   - A pole and zero overlap at -2, indicating pole-zero cancellation.
+   - The system is asymptotically stable.
 
-- All poles have negative real parts and lie in the left-half plane.
-- A pole and zero overlap at \(s=-2\), indicating pole-zero cancellation.
-- The system satisfies the stability condition and is asymptotically stable.
-
-2. Unstable system
-
-- One pole has a positive real part (\(s=2\)) and lies in the right-half plane.
-- The other pole lies in the left-half plane at \(s=-1\).
-- The presence of a right-half-plane pole makes the system unstable.
+2. Unstable system (G_unstable)
+   - One pole has a positive real part (2) and lies in the right-half plane.
+   - The other pole lies in the left-half plane at -1.
+   - The presence of a right-half-plane pole makes the system unstable.
 
 **Simulation Results:**
 
 Stable System Pole-Zero Plot
 
-![Stable System Pole-Zero Plot](pole_zero_plot.png)
+![Stable System Pole-Zero Plot](Images/stable_pole_zero_plot.png)
 
 Unstable System Pole-Zero Plot
 
-![Unstable System Pole-Zero Plot](results/unstable_pole_zero_plot.png)
+![Unstable System Pole-Zero Plot](Images/unstable_pole_zero_plot.png)
+
+
 ## Tools and Libraries
 
 - Python
